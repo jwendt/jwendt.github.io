@@ -14,18 +14,19 @@ You can find more information about me and my work below and at the following li
 
 [pdf_logo]: images/pdf_16.png "PDF"
 [doi_logo]: images/doi_16.png "DOI"
+[arxiv_logo]: images/arxiv-logomark-16.png "arXiv"
 
 ### Generative AI, Information Extraction, Data Management Systems, Applied ML
 
 Work done while at Google.
 
-1. [![pdf][pdf_logo]](publications/2025_COLING_Hwang.pdf) [🔗](https://aclanthology.org/2025.coling-main.721/) E. Hwang, Y. Zhou, B. Gunel, **J. B. Wendt**, S. Tata, "SUMIE: A Synthetic Benchmark for Incremental Entity Summarization," in _Proceedings of the 31st International Conference on Computational Linguistics (COLING)_, pp. 10839-10864, 2025. ([🔗 arXiv](https://arxiv.org/abs/2406.05079))
+1. [![pdf][pdf_logo]](publications/2025_COLING_Hwang.pdf) [🔗](https://aclanthology.org/2025.coling-main.721/) [![arXiv][arxiv_logo]](https://arxiv.org/abs/2406.05079) E. Hwang, Y. Zhou, B. Gunel, **J. B. Wendt**, S. Tata, "SUMIE: A Synthetic Benchmark for Incremental Entity Summarization," in _Proceedings of the 31st International Conference on Computational Linguistics (COLING)_, pp. 10839-10864, 2025.
 
-1. D. Jayalath, **J. B. Wendt**, N. Monath, S. Tata, B. Gunel, "PRISM: Efficient Long-Range Reasoning With Short-Context LLMs," to appear in _Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP)_, 2025. ([🔗 arXiv](https://arxiv.org/abs/2412.18914))
+1. [![arXiv][arxiv_logo]](https://arxiv.org/abs/2412.18914) D. Jayalath, **J. B. Wendt**, N. Monath, S. Tata, B. Gunel, "PRISM: Efficient Long-Range Reasoning With Short-Context LLMs," to appear in _Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP)_, 2025.
 
-1. [![pdf][pdf_logo]](publications/2024_EMNLP_Hwang.pdf) [🔗](https://aclanthology.org/2024.findings-emnlp.220/) E. Hwang, Y. Zhou, **J. B. Wendt**, B. Gunel, N. Vo, S. Tata, "Enhancing Incremental Summarization with Structured Representations," in _Findings of the Association for Computational Linguistics: EMNLP 2024_, pp. 3830-3842, 2024. ([🔗 arXiv](https://arxiv.org/abs/2407.15021))
+1. [![pdf][pdf_logo]](publications/2024_EMNLP_Hwang.pdf) [🔗](https://aclanthology.org/2024.findings-emnlp.220/) [![arXiv][arxiv_logo]](https://arxiv.org/abs/2407.15021) E. Hwang, Y. Zhou, **J. B. Wendt**, B. Gunel, N. Vo, S. Tata, "Enhancing Incremental Summarization with Structured Representations," in _Findings of the Association for Computational Linguistics: EMNLP 2024_, pp. 3830-3842, 2024.
 
-1. [![pdf][pdf_logo]](publications/arxiv-2403.19710-strum-llm.pdf) [🔗](https://arxiv.org/abs/2403.19710) B. Gunel, **J. B. Wendt**, J. Xie, Y. Zhou, N. Vo, Z. Fisher, S. Tata, "STRUM-LLM: Attributed and Structured Contrastive Summarization," arXiv preprint 2403.19710, 2024.
+1. [![pdf][pdf_logo]](publications/arxiv-2403.19710-strum-llm.pdf) [![arXiv][arxiv_logo]](https://arxiv.org/abs/2403.19710) B. Gunel, **J. B. Wendt**, J. Xie, Y. Zhou, N. Vo, Z. Fisher, S. Tata, "STRUM-LLM: Attributed and Structured Contrastive Summarization," arXiv preprint 2403.19710, 2024.
 
 1. [![pdf][pdf_logo]](publications/2024_ICDE_Xie.pdf) [![doi][doi_logo]](https://doi.org/10.1109/ICDE60146.2024.00359) J. Xie, **J. B. Wendt**, Y. Zhou, S. Ebner, S. Tata, "FieldSwap: Data Augmentation for Effective Form-Like Document Extraction," _Proceedings of the International Conference on Data Engineering (ICDE)_, pp. 4722-4732, 2024.
 
