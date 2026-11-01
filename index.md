@@ -127,8 +127,9 @@ Work done while an intern in the Geophysics department at UC Riverside.
   * [![pdf][pdf_logo] US Patent 10,387,559](publications/US10387559.pdf). Template-based identification of user interest.
 
 * **Pending** <!-- Pending -->
+  * [🔗 US Patent App. 19/057,522](https://patents.google.com/patent/US20260244446A1). Automatically Enhancing API Documentation Using Self-Play.
   * [🔗 US Patent App. 19/347,584](https://patents.google.com/patent/US20260093688A1). Incremental task performance using a structured memory.
-  * [🔗 US Patent App. 19/244,881](https://patents.google.com/patent/US20250390544A1/). Incremental structured summarization using generative neural networks.
+  * [🔗 US Patent App. 19/244,881](https://patents.google.com/patent/US20250390544A1). Incremental structured summarization using generative neural networks.
   * [![pdf][pdf_logo] US Patent App. 17/891,635](publications/US20240054390A1.pdf). Leveraging machine learning models to identify missing or incorrect labels in training or testing data.
   
 * **Abandoned**
