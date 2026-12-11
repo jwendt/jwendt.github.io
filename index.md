@@ -120,7 +120,7 @@ Work done while an intern in the Geophysics department at UC Riverside.
 ## Patents
 
 * **Issued**
-  * [🔗 US Patent 12,717,860](https://patents.google.com/patent/US12717860B2/en). Incremental structured summarization using generative neural networks.
+  * [![pdf][pdf_logo] US Patent 12,717,860](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12717860). Incremental structured summarization using generative neural networks.
   * [![pdf][pdf_logo] US Patent 12,354,396](publications/US12354396B2.pdf). System for information extraction from form-like documents.
   * [![pdf][pdf_logo] US Patent 11,830,269](publications/US11830269.pdf). System for information extraction from form-like documents.
   * [![pdf][pdf_logo] US Patent 11,393,233](publications/US11393233.pdf). System for information extraction from form-like documents.
